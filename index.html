@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №7</title>
+</head>
+<body>
+    <h1>Приветствую Вас!!! Откройте консоль для проверки скриптов (F12)</h1>
+    <div class="tasks">
+        <h2>Числа</h2>
+        <ol>
+            <li><strong>Сложение трёх чисел</strong><br>
+            Напишите функцию <code>sumThree(a, b, c)</code>, которая принимает три числа и возвращает их сумму.</li>
+            <li><strong>Проверка на отрицательное число</strong><br>
+            Напишите функцию <code>isNegative(num)</code>, которая возвращает <code>true</code>, если число отрицательное, и <code>false</code> в противном случае.</li>
+            <li><strong>Умножение чисел</strong><br>
+            Напишите функцию <code>multiply(a, b)</code>, которая возвращает произведение двух чисел.</li>
+            <li><strong>Определение целого числа</strong><br>
+            Напишите функцию <code>isInteger(num)</code>, которая проверяет, является ли число целым.</li>
+            <li><strong>Подсчет процента</strong><br>
+            Напишите функцию <code>percentage(total, percent)</code>, которая вычисляет, сколько составляет <code>percent</code> процентов от числа <code>total</code>.</li>
+        </ol>
+
+        <h2>Строки</h2>
+        <ol>
+            <li><strong>Последний символ строки</strong><br>
+            Напишите функцию <code>lastChar(str)</code>, которая возвращает последний символ строки.</li>
+            <li><strong>Преобразование строки в нижний регистр</strong><br>
+            Напишите функцию <code>toLower(str)</code>, которая возвращает строку в нижнем регистре.</li>
+            <li><strong>Проверка вхождения подстроки</strong><br>
+            Напишите функцию <code>contains(str, subStr)</code>, которая проверяет, содержит ли строка <code>str</code> подстроку <code>subStr</code>.</li>
+            <li><strong>Удвоение строки</strong><br>
+            Напишите функцию <code>repeatTwice(str)</code>, которая возвращает строку, повторённую дважды.</li>
+            <li><strong>Удаление пробелов с начала и конца строки</strong><br>
+            Напишите функцию <code>trimSpaces(str)</code>, которая удаляет пробелы в начале и конце строки.</li>
+        </ol>
+
+        <h2><mark>Булевы значения</mark></h2>
+        <ol>
+            <li><strong>Логическое «И НЕ»</strong><br>
+            Напишите функцию <code>andNot(a, b)</code>, которая возвращает результат логической операции «И НЕ».</li>
+            <li><strong><mark>Проверка значения</mark></strong><br>
+            Напишите функцию <code>isTrue(value)</code>, которая возвращает <code>true</code>, если передано булево значение <code>true</code>, и <code>false</code> в противном случае.</li>
+            <li><strong>Сравнение двух логических значений</strong><br>
+            Напишите функцию <code>isSame(a, b)</code>, которая возвращает <code>true</code>, если значения одинаковые, и <code>false</code> в противном случае.</li>
+            <li><strong>Логическое исключающее «ИЛИ»</strong><br>
+            Напишите функцию <code>xor(a, b)</code>, которая возвращает результат операции «исключающее ИЛИ».</li>
+            <li><strong>Обратное значение</strong><br>
+            Напишите функцию <code>toggle(value)</code>, которая возвращает обратное булево значение.</li>
+        </ol>
+
+        <h2><mark>Объекты</mark></h2>
+        <ol>
+            <li><strong>Проверка существования свойства</strong><br>
+            Напишите функцию <code>hasKey(obj, key)</code>, которая проверяет, есть ли у объекта <code>obj</code> свойство <code>key</code>.</li>
+            <li><strong>Получение всех ключей объекта</strong><br>
+            Напишите функцию <code>getKeys(obj)</code>, которая возвращает строку со всеми ключами объекта через запятую.</li>
+            <li><strong>Сравнение двух объектов</strong><br>
+            Напишите функцию <code>isEqual(obj1, obj2)</code>, которая возвращает <code>true</code>, если объекты идентичны.</li>
+            <li><strong><mark>Удаление свойства из объекта</mark>У</strong><br>
+            Напишите функцию <code>removeKey(obj, key)</code>, которая удаляет свойство <code>key</code> из объекта <code>obj</code>.</li>
+            <li><strong>Проверка значения свойства</strong><br>
+            Напишите функцию <code>isValueEqual(obj, key, value)</code>, которая проверяет, равно ли значение свойства <code>key</code> в объекте <code>obj</code> переданному значению <code>value</code>.</li>
+        </ol>
+
+        <h2>Задачи на массивы</h2>
+        <ol>
+            <li><strong>Создание массива из чисел</strong><br>
+            Напишите функцию <code>createArray(start, end)</code>, которая принимает два числа <code>start</code> и <code>end</code> и возвращает массив чисел от <code>start</code> до <code>end</code> включительно.</li>
+            <li><strong>Проверка элемента в массиве</strong><br>
+            Напишите функцию <code>contains(array, element)</code>, которая проверяет, есть ли элемент в массиве.</li>
+            <li><strong>Длина массива</strong><br>
+            Напишите функцию <code>getLength(array)</code>, которая возвращает количество элементов в массиве.</li>
+            <li><strong>Добавление элемента в конец массива</strong><br>
+            Напишите функцию <code>addToEnd(array, element)</code>, которая добавляет элемент в конец массива и возвращает обновлённый массив.</li>
+            <li><strong>Получение последнего элемента массива</strong><br>
+            Напишите функцию <code>getLastElement(array)</code>, которая возвращает последний элемент массива.</li>
+        </ol>
+
+        <h2>Задачи на обработку массивов с помощью forEach</h2>
+        <ol>
+            <li><strong>Вывод всех элементов массива в консоль</strong><br>
+            Напишите функцию <code>logElements(array)</code>, которая выводит каждый элемент массива в консоль.</li>
+            <li><strong>Сумма чисел массива</strong><br>
+            Напишите функцию <code>sumArray(array)</code>, которая считает и возвращает сумму всех чисел в массиве.</li>
+            <li><strong>Преобразование строк в верхний регистр</strong><br>
+            Напишите функцию <code>toUpperCase(array)</code>, которая выводит строки массива в верхнем регистре (без изменения массива).</li>
+            <li><strong>Подсчёт количества отрицательных чисел</strong><br>
+            Напишите функцию <code>countNegatives(array)</code>, которая возвращает количество отрицательных чисел в массиве.</li>
+            <li><strong>Вывод чётных чисел</strong><br>
+            Напишите функцию <code>logEven(array)</code>, которая выводит только чётные числа из массива в консоль.</li>
+        </ol>
+
+        <h2>Задачи на map</h2>
+        <ol>
+            <li><strong>Квадраты чисел</strong><br>
+            Напишите функцию <code>squareNumbers(array)</code>, которая возвращает новый массив, содержащий квадраты чисел из исходного массива.</li>
+            <li><strong>Удвоение элементов массива</strong><br>
+            Напишите функцию <code>doubleElements(array)</code>, которая возвращает массив, в котором каждый элемент исходного массива умножен на 2.</li>
+            <li><strong>Извлечение первых букв строк</strong><br>
+            Напишите функцию <code>getFirstLetters(array)</code>, которая принимает массив строк и возвращает массив первых букв каждой строки.</li>
+            <li><strong>Добавление префикса к строкам</strong><br>
+            Напишите функцию <code>addPrefix(array, prefix)</code>, которая возвращает массив строк с добавленным префиксом к каждому элементу.</li>
+            <li><strong>Приведение чисел к строкам</strong><br>
+            Напишите функцию <code>numbersToStrings(array)</code>, которая преобразует все числа массива в строки и возвращает новый массив.</li>
+        </ol>
+
+    </div>
+    <script>    
+            //Числа
+            function sumThree(a, b, c) {
+                return a + b + c;
+            }
+
+            function isNegative(num) {
+                return num < 0;
+            }
+
+            function multiply(a, b) {
+                return a * b;
+            }
+
+            function isInteger(num) {
+                return num % 1 === 0;
+            }
+
+            function percentage(total, percent) {
+                return total / 100 * percent;
+            }
+            //Сроки
+            function lastChar(str) {
+                return str[str.length - 1];
+            }
+            function toLower(str) {
+                return str.toLowerCase();
+            }
+
+            function containsStr(str, subStr) {
+                return str.includes(subStr);
+            }
+
+            function repeatTwice(str) {
+                return str + str;
+            }
+
+            function trimSpaces(str) {
+                return str.trim();
+            }
+        //Булевые значения
+            function isTrue(value) {
+                return value === true;
+            }
+        //Объекты
+            function removeKey(obj, key) {
+                delete obj[key];
+                return obj;
+            }
+        //Массивы
+            function createArray(start, end) {
+                const result = [];
+                for (let i = start; i <= end; i++) {
+                    result.push(i);
+                }
+                return result;
+            }
+            function contains(array, element) {
+                return array.includes(element);
+            }
+            function getLength(array) {
+                return array.length;
+            }
+            function addToEnd(array, element) {
+                array.push(element);
+                return array;
+            }
+            function getLastElement(array) {
+                return array[array.length - 1];
+            }
+        //Обработка массивов
+            function logElements(array) {
+                array.forEach(function (item) {
+                    console.log(item);
+                });
+            }
+
+            function sumArray(array) {
+                let sum = 0;
+                array.forEach(function (number) {
+                    sum += number;
+                });
+                return sum;
+             }
+
+            function toUpperCase(array) {
+                array.forEach(function (text) {
+                    console.log(text.toUpperCase());
+                });
+            }
+
+            function countNegatives(array) {
+                let count = 0;
+                array.forEach(function (number) {
+                    if (number < 0) {
+                        count++;
+                    }
+                });
+                return count;
+             }
+
+            function logEven(array) {
+                array.forEach(function (number) {
+                    if (number % 2 === 0) {
+                        console.log(number);
+                    } 
+                });
+            }
+            //Задачи на map
+            function squareNumbers(array) {
+                return array.map(function (number) {
+                    return number * number;
+                });
+            }
+
+            function doubleElements(array) {
+                return array.map(function (number) {
+                    return number * 2;
+                });
+            }
+
+            function getFirstLetters(array) {
+                return array.map(function (text) {
+                    return text[0];
+                });
+            }
+
+            function addPrefix(array, prefix) {
+                return array.map(function (text) {
+                    return prefix + text;
+                });
+            }
+
+            function numbersToStrings(array) {
+                return array.map(function (number) {
+                    return String(number);
+                });
+            }
+    </script>
+</body>
+</html>
